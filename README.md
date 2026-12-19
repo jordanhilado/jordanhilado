@@ -1,7 +1,7 @@
 <a href="https://jordanhilado.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./card-dark.svg">
-    <img src="./card-light.svg" width="100%" alt="Jordan Hilado. Software engineer in San Francisco, building distributed systems at Microsoft and chasing a Boston Marathon qualifier. ASCII art of the Golden Gate Bridge at sunset, a runner striding along a trail, and a list of projects.">
+    <img src="./card-light.svg" width="100%" alt="Jordan Hilado. Software engineer in San Francisco, building distributed systems at Microsoft and chasing a Boston Marathon qualifier. ASCII art of the Golden Gate Bridge at sunset, a list of projects, and a runner striding along a trail.">
   </picture>
 </a>
 
